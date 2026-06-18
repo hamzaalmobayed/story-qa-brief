@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story QA Brief"
+  short_description: "Summarize stories, SRS, tests, live checks"
+  default_prompt: "Use $story-qa-brief to show its capabilities, then ask for a GitHub repo/label or Jira project/JQL for user stories."
